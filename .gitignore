@@ -1,0 +1,6 @@
+.env
+cover_letter.txt
+__pycache__/
+*.pyc
+.venv/
+.python-version
